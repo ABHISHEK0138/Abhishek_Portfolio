@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><div className="container footer-inner"><a className="brand text-shimmer" href="#home">A</a><p>Designed & built with purpose. © {new Date().getFullYear()} Abhishek.</p><a href="#home">Back to top ↑</a></div></footer>}
